@@ -1,0 +1,186 @@
+[
+    {
+        "name": "Louis",
+        "level": 2,
+        "owner": 266724836410261506,
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 8,
+            "dexterity": 16,
+            "constitution": 10,
+            "intelligence": 16,
+            "wisdom": 10,
+            "charisma": 14
+        },
+        "image": "https://files.d20.io/images/409037013/3PPYwu66ImkezVRnQnXufw/max.jpg",
+        "rolls": [
+            {
+                "name": "Adaga",
+                "value": "1d4",
+                "attribute": "dexterity",
+                "proficient": true,
+                "media": ""
+            },
+            {
+                "name": "Espada Curta \u2694\ufe0f",
+                "value": "1d6",
+                "attribute": "dexterity",
+                "proficient": true,
+                "media": ""
+            },
+            {
+                "name": "Destruir Mundo \ud83d\udc7f",
+                "value": "200d9999",
+                "attribute": "intelligence",
+                "proficient": true,
+                "media": "https://media1.tenor.com/m/nWFEQSRqdTYAAAAC/destroy-planets.gif"
+            },
+            {
+                "name": "Depress\u00e3o",
+                "value": "1d0",
+                "attribute": "constitution",
+                "proficient": true,
+                "media": "https://media1.tenor.com/m/i3X2CM8lWCgAAAAC/asdasd-asd-sad.gif"
+            },
+            {
+                "name": "Depress\u00e3o",
+                "value": "1d1",
+                "attribute": "dexterity",
+                "proficient": true,
+                "media": "https://media1.tenor.com/m/i3X2CM8lWCgAAAAC/asdasd-asd-sad.gif"
+            },
+            {
+                "name": "Tristeza",
+                "value": "1d2",
+                "attribute": "constitution",
+                "proficient": true,
+                "media": "https://media1.tenor.com/m/i3X2CM8lWCgAAAAC/asdasd-asd-sad.gif"
+            }
+        ]
+    },
+    {
+        "name": "Akmenos A.",
+        "level": 2,
+        "owner": 745144868468293662,
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 10,
+            "dexterity": 16,
+            "constitution": 11,
+            "intelligence": 11,
+            "wisdom": 10,
+            "charisma": 17
+        },
+        "image": "",
+        "rolls": [
+            {
+                "name": "fire bolt",
+                "value": "1d10",
+                "attribute": "charisma",
+                "proficient": true,
+                "media": ""
+            }
+        ]
+    },
+    {
+        "name": "Pele",
+        "level": 12,
+        "owner": 260492368548069376,
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 10,
+            "dexterity": 20,
+            "constitution": 16,
+            "intelligence": 12,
+            "wisdom": 12,
+            "charisma": 15
+        },
+        "image": "",
+        "rolls": [
+            {
+                "name": "Dibreblee",
+                "value": "1d20",
+                "attribute": "dexterity",
+                "proficient": true,
+                "media": ""
+            }
+        ]
+    },
+    {
+        "name": "Rogerin",
+        "level": 1,
+        "owner": 597925969067638785,
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 2,
+            "dexterity": 2,
+            "constitution": 2,
+            "intelligence": 3,
+            "wisdom": 3,
+            "charisma": 3
+        },
+        "image": "",
+        "rolls": []
+    },
+    {
+        "name": "Kairon",
+        "level": 2,
+        "owner": 770411298516631562,
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 8,
+            "dexterity": 14,
+            "constitution": 10,
+            "intelligence": 10,
+            "wisdom": 14,
+            "charisma": 17
+        },
+        "image": "",
+        "rolls": [
+            {
+                "name": "porrata",
+                "value": "1d10",
+                "attribute": "charisma",
+                "proficient": true,
+                "media": ""
+            }
+        ]
+    },
+    {
+        "name": "Hitler o matador de Judeus",
+        "level": 99,
+        "owner": 256503823781068802,
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 99,
+            "dexterity": 99,
+            "constitution": 99,
+            "intelligence": 99,
+            "wisdom": 99,
+            "charisma": 99
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Adolf_Hitler_colorized.jpg",
+        "rolls": [
+            {
+                "name": "Holocausto",
+                "value": "300d1000",
+                "attribute": "strength",
+                "proficient": true,
+                "media": "https://aventurasnahistoria.com.br/media/stories/maus-hq-que-denunciou-os-horrores-do-holocausto/assets/27.gif"
+            },
+            {
+                "name": "Expans\u00e3o de Dom\u00ednio: Holocausto Prime",
+                "value": "6D100",
+                "attribute": "strength",
+                "proficient": true,
+                "media": "https://media.tenor.com/hp1qKBQclPMAAAAM/jujutsu-kaisen-shibuya-arc-sukuna-domain-expansion.gif"
+            }
+        ]
+    }
+]

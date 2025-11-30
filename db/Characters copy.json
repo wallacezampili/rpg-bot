@@ -1,0 +1,121 @@
+[
+    {
+        "name": "Louis",
+        "level": 2,
+        "owner": "Wallace",
+        "proficiencies": [
+            "Acrobatics",
+            "Persuasion",
+            "Stealth"
+        ],
+        "expertises": [
+            "Stealth"
+        ],
+        "attributes": {
+            "strength": 0,
+            "dexterity": 16,
+            "constitution": 0,
+            "intelligence": 0,
+            "wisdom": 0,
+            "charisma": 0
+        },
+        "rolls": [
+            {
+                "name": "Dagger",
+                "value": "1d4",
+                "attribute": "dexterity",
+                "proficient": true
+            },
+            {
+                "name": "Shortsword (Finesse)",
+                "value": "1d6",
+                "attribute": "dexterity",
+                "proficient": true
+            }
+        ]
+    },
+    {
+        "name": "Mortis",
+        "level": 3,
+        "owner": "Wallace",
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 0,
+            "dexterity": 16,
+            "constitution": 0,
+            "intelligence": 0,
+            "wisdom": 0,
+            "charisma": 0
+        },
+        "rolls": []
+    },
+    {
+        "name": "Ammon",
+        "level": 4,
+        "owner": "Wallace",
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 0,
+            "dexterity": 16,
+            "constitution": 0,
+            "intelligence": 0,
+            "wisdom": 0,
+            "charisma": 0
+        },
+        "rolls": []
+    },
+    {
+        "name": "Coco",
+        "level": 2,
+        "owner": "Ana",
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 0,
+            "dexterity": 16,
+            "constitution": 0,
+            "intelligence": 0,
+            "wisdom": 0,
+            "charisma": 0
+        },
+        "rolls": [
+            {
+                "name": "GreatSword",
+                "value": "2d8",
+                "attribute": "strength",
+                "proficient": true
+            }
+        ]
+    },
+    {
+        "name": "Blake",
+        "level": 2,
+        "owner": "Vini",
+        "proficiencies": [],
+        "expertises": [],
+        "attributes": {
+            "strength": 0,
+            "dexterity": 16,
+            "constitution": 0,
+            "intelligence": 0,
+            "wisdom": 0,
+            "charisma": 0
+        },
+        "rolls": [
+            {
+                "name": "Monk Punch",
+                "value": "1d8",
+                "attribute": "dexterity",
+                "proficient": true
+            },
+            {
+                "name": "Fishing Rod",
+                "value": "1d8",
+                "attribute": "dexterity",
+                "proficient": true
+            }
+        ]
+    }
+]
